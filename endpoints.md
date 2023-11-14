@@ -55,11 +55,11 @@ header: 123
 "username": "Плетнев Тимофей",
 		"shortName": "ПТ"
 	},
-"createdDate": timestamp
+"createdDate": "2023-11-14T15:22:33.091Z"
 },
 {
 "id": 123,
-"createdDate": timestamp
+"createdDate": "2023-11-14T15:22:33.091Z"
 },
 ]
 ```
@@ -72,8 +72,8 @@ header: 123
 ```json
 {
 "id": 123,
-"createdDate": timestamp,
-owner: {
+"createdDate": "2023-11-14T15:22:33.091Z",
+"owner": {
 		"id": 123,
 "username": "Плетнев Тимофей",
 	"shortName": "ПТ"
