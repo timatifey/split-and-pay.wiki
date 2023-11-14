@@ -1,4 +1,4 @@
-– создание юзера
+# создание юзера
 
 POST /api/user/
 ```json
@@ -7,7 +7,7 @@ POST /api/user/
 }
 ```
 
-– обновление юзера 
+# обновление юзера 
 
 PUT /api/user/
 ```json
@@ -25,7 +25,7 @@ response:  200
 
 response: 400
 
-– создание комнаты
+# создание комнаты
 POST /api/rooms
 header: 123
 ```json
@@ -41,7 +41,7 @@ response:  200
 }
 ```
 
-– получение комнат
+# получение комнат
 
 GET /api/rooms
 header: 123
@@ -49,49 +49,49 @@ header: 123
 ```json
 [
 {
-“id”: 234,
-“owner”: {
-			“id”: 123
-“username”: “Плетнев Тимофей”,
-		“shortName”: “ПТ”
+"id": 234,
+"owner": {
+			"id": 123
+"username": "Плетнев Тимофей",
+		"shortName": "ПТ"
 	},
-“createdDate”: timestamp
+"createdDate": timestamp
 },
 {
-“id”: 123,
-“createdDate”: timestamp
+"id": 123,
+"createdDate": timestamp
 },
 ]
 ```
 
-– получение одной комнаты
+# получение одной комнаты
 
 GET /api/rooms/{room_id}
 header: 123
 
 ```json
 {
-“id”: 123,
-“createdDate”: timestamp,
+"id": 123,
+"createdDate": timestamp,
 owner: {
-		“id”: 123,
-“username”: “Плетнев Тимофей”,
-	“shortName”: “ПТ”
+		"id": 123,
+"username": "Плетнев Тимофей",
+	"shortName": "ПТ"
 },
-“users”: [
+"users": [
 	{
-			“id”: 123
-“username”: “Плетнев Тимофей”,
-		“shortName”: “ПТ”
+			"id": 123
+"username": "Плетнев Тимофей",
+		"shortName": "ПТ"
 	}
 ],
-“check”: [
-	“name”: ,
-	“amount”: ,
-	“users”: [
+"check": [
+	"name": ,
+	"amount": ,
+	"users": [
 		{
-“username”: “Плетнев Тимофей”,
-		“shortName”: “ПТ”
+"username": "Плетнев Тимофей",
+		"shortName": "ПТ"
 		}
 ]
 ]
