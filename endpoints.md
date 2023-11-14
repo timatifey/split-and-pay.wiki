@@ -60,11 +60,16 @@ _response:_ 200
          "username":"Плетнев Тимофей",
          "shortName":"ПТ"
       },
-      "createdDate":"2023-11-14T15:22:33.091Z"
+      "createdAt":"2023-11-14T15:22:33.091Z"
    },
    {
       "id":123,
-      "createdDate":"2023-11-14T15:22:33.091Z"
+      "owner":{
+         "id":123,
+         "username":"Плетнев Тимофей",
+         "shortName":"ПТ"
+      },
+      "createdAt":"2023-11-14T15:22:33.091Z"
    }
 ]
 ```
@@ -96,8 +101,8 @@ _response:_ 200
       "amount":"",
       "users":[
          {
-            "username":"Плетнев Тимофей",
-            "shortName":"ПТ"
+            "username":"Чернобыльский Ежик",
+            "shortName":"ЧЕ"
          }
       ]
    ]
