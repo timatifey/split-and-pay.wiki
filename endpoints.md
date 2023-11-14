@@ -1,32 +1,36 @@
-# создание юзера
+#  Cоздание юзера
 
-POST /api/user/
+**POST** /api/user/
 ```json
 {
    "username": "test"
 }
 ```
-
-# обновление юзера 
-
-PUT /api/user/
-```json
-{
-   "username": "test"
-}
-```
-
-response:  200
+_response:_ 200
 ```json
 {
    "id": 123
 }
 ```
 
-response: 400
+# Обновление юзера 
 
-# создание комнаты
-POST /api/rooms
+**PUT** /api/user/
+```json
+{
+   "username": "test2"
+}
+```
+
+_response:_  200
+```json
+{
+   "id": 123
+}
+```
+
+# Создание комнаты
+**POST** /api/rooms
 header: 123
 ```json
 {
@@ -41,11 +45,12 @@ response:  200
 }
 ```
 
-# получение комнат
+# Получение комнат
 
-GET /api/rooms
+**GET** /api/rooms
 header: 123
 
+_response:_ 200
 ```json
 [
    {
@@ -64,11 +69,12 @@ header: 123
 ]
 ```
 
-# получение одной комнаты
+# Получение одной комнаты
 
-GET /api/rooms/{room_id}
+**GET** /api/rooms/{room_id}
 header: 123
 
+_response:_ 200
 ```json
 {
    "id":123,
@@ -95,6 +101,16 @@ header: 123
          }
       ]
    ]
+}
+```
+# Генерация случайного имени
+
+**GET** /api/misc/randomName
+
+_response:_ 200
+```json
+{
+   "username":"Пьяный Дровосек"
 }
 ```
 
