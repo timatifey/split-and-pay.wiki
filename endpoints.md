@@ -3,7 +3,7 @@
 POST /api/user/
 ```json
 {
-	"username": "test"
+   "username": "test"
 }
 ```
 
@@ -12,14 +12,14 @@ POST /api/user/
 PUT /api/user/
 ```json
 {
-	"username": "test"
+   "username": "test"
 }
 ```
 
 response:  200
 ```json
 {
-	"id": 123
+   "id": 123
 }
 ```
 
@@ -30,14 +30,14 @@ POST /api/rooms
 header: 123
 ```json
 {
-	"name": "roomName"
+   "name":"roomName"
 }
 ```
 
 response:  200
 ```json
 {
-	"id": 234
+   "id":234
 }
 ```
 
@@ -48,19 +48,19 @@ header: 123
 
 ```json
 [
-{
-"id": 234,
-"owner": {
-			"id": 123
-"username": "Плетнев Тимофей",
-		"shortName": "ПТ"
-	},
-"createdDate": "2023-11-14T15:22:33.091Z"
-},
-{
-"id": 123,
-"createdDate": "2023-11-14T15:22:33.091Z"
-},
+   {
+      "id":234,
+      "owner":{
+         "id":123,
+         "username":"Плетнев Тимофей",
+         "shortName":"ПТ"
+      },
+      "createdDate":"2023-11-14T15:22:33.091Z"
+   },
+   {
+      "id":123,
+      "createdDate":"2023-11-14T15:22:33.091Z"
+   }
 ]
 ```
 
@@ -71,31 +71,30 @@ header: 123
 
 ```json
 {
-"id": 123,
-"createdDate": "2023-11-14T15:22:33.091Z",
-"owner": {
-		"id": 123,
-"username": "Плетнев Тимофей",
-	"shortName": "ПТ"
-},
-"users": [
-	{
-			"id": 123
-"username": "Плетнев Тимофей",
-		"shortName": "ПТ"
-	}
-],
-"check": [
-	"name": ,
-	"amount": ,
-	"users": [
-		{
-"username": "Плетнев Тимофей",
-		"shortName": "ПТ"
-		}
-]
-]
-
+   "id":123,
+   "createdDate":"2023-11-14T15:22:33.091Z",
+   "owner":{
+      "id":123,
+      "username":"Плетнев Тимофей",
+      "shortName":"ПТ"
+   },
+   "users":[
+      {
+         "id":123,
+         "username":"Плетнев Тимофей",
+         "shortName":"ПТ"
+      }
+   ],
+   "check":[
+      "name":"",
+      "amount":"",
+      "users":[
+         {
+            "username":"Плетнев Тимофей",
+            "shortName":"ПТ"
+         }
+      ]
+   ]
 }
 ```
 
