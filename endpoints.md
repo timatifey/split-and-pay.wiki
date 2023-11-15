@@ -16,6 +16,7 @@ _response:_ 200
 # Обновление юзера 
 
 **PUT** /api/user/
+
 header: userId:6553ed8c624de13a7e3af92d
 ```json
 {
@@ -32,6 +33,7 @@ _response:_  200
 
 # Создание комнаты
 **POST** /api/rooms
+
 header: userId:6553ed8c624de13a7e3af92d
 ```json
 {
@@ -49,6 +51,7 @@ response:  200
 # Получение комнат
 
 **GET** /api/rooms
+
 header: userId:6553ed8c624de13a7e3af92d
 
 _response:_ 200
@@ -78,6 +81,7 @@ _response:_ 200
 # Получение одной комнаты
 
 **GET** /api/rooms/{room_id}
+
 header: userId:6553ed8c624de13a7e3af92d
 
 _response:_ 200
