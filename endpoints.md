@@ -9,13 +9,14 @@
 _response:_ 200
 ```json
 {
-   "id": 123
+   "id": "6553ed8c624de13a7e3af92d"
 }
 ```
 
 # Обновление юзера 
 
 **PUT** /api/user/
+header: userId:6553ed8c624de13a7e3af92d
 ```json
 {
    "username": "test2"
@@ -25,13 +26,13 @@ _response:_ 200
 _response:_  200
 ```json
 {
-   "id": 123
+   "id": "6553ed8c624de13a7e3af92d"
 }
 ```
 
 # Создание комнаты
 **POST** /api/rooms
-header: 123
+header: userId:6553ed8c624de13a7e3af92d
 ```json
 {
    "name":"roomName"
@@ -41,14 +42,14 @@ header: 123
 response:  200
 ```json
 {
-   "id":234
+   "id": 234
 }
 ```
 
 # Получение комнат
 
 **GET** /api/rooms
-header: 123
+header: userId:6553ed8c624de13a7e3af92d
 
 _response:_ 200
 ```json
@@ -56,7 +57,7 @@ _response:_ 200
    {
       "id":234,
       "owner":{
-         "id":123,
+         "id": "6553ed8c624de13a7e3af92d",
          "username":"Плетнев Тимофей",
          "shortName":"ПТ"
       },
@@ -65,7 +66,7 @@ _response:_ 200
    {
       "id":123,
       "owner":{
-         "id":123,
+         "id":"6553ed8c624de13a7e3af92d",
          "username":"Плетнев Тимофей",
          "shortName":"ПТ"
       },
@@ -77,7 +78,7 @@ _response:_ 200
 # Получение одной комнаты
 
 **GET** /api/rooms/{room_id}
-header: 123
+header: userId:6553ed8c624de13a7e3af92d
 
 _response:_ 200
 ```json
@@ -85,13 +86,13 @@ _response:_ 200
    "id":123,
    "createdDate":"2023-11-14T15:22:33.091Z",
    "owner":{
-      "id":123,
+      "id":"6553ed8c624de13a7e3af92d",
       "username":"Плетнев Тимофей",
       "shortName":"ПТ"
    },
    "users":[
       {
-         "id":123,
+         "id":"6553ed8c624de13a7e3af92d",
          "username":"Плетнев Тимофей",
          "shortName":"ПТ"
       }
@@ -101,6 +102,7 @@ _response:_ 200
       "amount":"",
       "users":[
          {
+            "id": "6553ed8c248dr16a0e3gU92e",
             "username":"Чернобыльский Ежик",
             "shortName":"ЧЕ"
          }
