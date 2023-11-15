@@ -114,6 +114,52 @@ _response:_ 200
    ]
 }
 ```
+
+# Добавление продукта вручную
+**POST** api/rooms/{room_id}/addProduct
+
+header: userId:6553ed8c624de13a7e3af92d
+```json
+{
+    "name": "Котлеты по киевски",
+    "amount": 200.0
+}
+```json
+
+_response:_ 200
+```
+{
+    "id": 3,
+    "owner": {
+        "id": "6553ed8c624de13a7e3af92d",
+        "username": "test",
+        "shortName": "T"
+    },
+    "createdAt": "2023-11-14T22:45:50.516",
+    "users": [
+        {
+            "id": "6553ed8c624de13a7e3af92d",
+            "username": "test",
+            "shortName": "T"
+        }
+    ],
+    "receipt": [
+        {
+            "name": "Котлеты по киевски",
+            "amount": 500.0,
+            "users": []
+        }
+    ]
+}
+```
+
+_response:_ 403
+```json
+{
+    "message": "Access denied"
+}
+```
+
 # Генерация случайного имени
 
 **GET** /api/misc/randomName
