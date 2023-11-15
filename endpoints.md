@@ -101,7 +101,7 @@ _response:_ 200
          "shortName":"ПТ"
       }
    ],
-   "check":[
+   "receipt":[
       "name":"",
       "amount":"",
       "users":[
