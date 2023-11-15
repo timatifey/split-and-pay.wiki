@@ -146,7 +146,7 @@ _response:_ 200
     "receipt": [
         {
             "name": "Котлеты по киевски",
-            "amount": 500.0,
+            "amount": 200.0,
             "users": []
         }
     ]
@@ -157,6 +157,98 @@ _response:_ 403
 ```json
 {
     "message": "Access denied"
+}
+```
+
+# Присоединиться к комнате
+**GET** api/rooms/{room_id}/connect
+
+header: userId:6554cab904fa8275cd461f0a
+
+_response:_ 200
+```
+{
+    "id": 3,
+    "owner": {
+        "id": "6553ed8c624de13a7e3af92d",
+        "username": "test",
+        "shortName": "T"
+    },
+    "createdAt": "2023-11-14T22:45:50.516",
+    "users": [
+        {
+            "id": "6553ed8c624de13a7e3af92d",
+            "username": "test",
+            "shortName": "T"
+        },
+        {
+            "id": "6554cab904fa8275cd461f0a",
+            "username": "Енот Полоскун",
+            "shortName": "ЕП"
+        }
+    ],
+    "receipt": [
+        {
+            "name": "Котлеты по киевски",
+            "amount": 200.0,
+            "users": []
+        }
+    ]
+}
+```
+
+# Добавление пользователя к продукту
+**POST** api/rooms/{room_id}/addUserToProduct
+
+header: userId:6553ed8c624de13a7e3af92d
+```json
+{
+    "productName": "Котлеты по киевски",
+    "userId": "6554cab904fa8275cd461f0a"
+}
+```
+_response:_ 200
+```json
+{
+    "id": 3,
+    "owner": {
+        "id": "6553ed8c624de13a7e3af92d",
+        "username": "test",
+        "shortName": "T"
+    },
+    "createdAt": "2023-11-14T22:45:50.516",
+    "users": [
+        {
+            "id": "6553ed8c624de13a7e3af92d",
+            "username": "test",
+            "shortName": "T"
+        },
+        {
+            "id": "6554cab904fa8275cd461f0a",
+            "username": "Енот Полоскун",
+            "shortName": "ЕП"
+        }
+    ],
+    "receipt": [
+        {
+            "name": "Котлеты по киевски",
+            "amount": 200.0,
+            "users": [
+                {
+                    "id": "6554cab904fa8275cd461f0a",
+                    "username": "Енот Полоскун",
+                    "shortName": "ЕП"
+                }
+            ]
+        }
+    ]
+}
+```
+
+_response:_ 404
+```json
+{
+    "message": "User with id 6554cbe77f4c1c781b9e5e44 was not found."
 }
 ```
 
