@@ -124,10 +124,10 @@ header: userId:6553ed8c624de13a7e3af92d
     "name": "Котлеты по киевски",
     "amount": 200.0
 }
-```json
+```
 
 _response:_ 200
-```
+```json
 {
     "id": 3,
     "owner": {
