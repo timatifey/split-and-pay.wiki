@@ -171,7 +171,7 @@ _response:_ 403
 header: userId:6554cab904fa8275cd461f0a
 
 _response:_ 200
-```
+```json
 {
     "id": 3,
     "owner": {
