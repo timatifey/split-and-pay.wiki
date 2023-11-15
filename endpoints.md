@@ -102,8 +102,8 @@ _response:_ 200
       }
    ],
    "receipt":[
-      "name":"",
-      "amount":"",
+      "name":"Пирожок с картошКАМ",
+      "amount": 500.0,
       "users":[
          {
             "id": "6553ed8c248dr16a0e3gU92e",
