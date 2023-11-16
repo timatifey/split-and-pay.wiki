@@ -45,9 +45,25 @@ header: userId:6553ed8c624de13a7e3af92d
 ```
 
 response:  200
+_response:_ 200
 ```json
 {
-   "id": 234
+   "id":123,
+   "createdDate":"2023-11-14T15:22:33.091Z",
+   "owner":{
+      "id":"6553ed8c624de13a7e3af92d",
+      "username":"Плетнев Тимофей",
+      "shortName":"ПТ"
+   },
+   "users":[
+      {
+         "id":"6553ed8c624de13a7e3af92d",
+         "username":"Плетнев Тимофей",
+         "shortName":"ПТ"
+      }
+   ],
+   "receipt":[
+   ]
 }
 ```
 
@@ -105,15 +121,17 @@ _response:_ 200
       }
    ],
    "receipt":[
-      "name":"Пирожок с картошКАМ",
-      "amount": 500.0,
-      "users":[
-         {
-            "id": "6553ed8c248dr16a0e3gU92e",
-            "username":"Чернобыльский Ежик",
-            "shortName":"ЧЕ"
-         }
-      ]
+      {
+         "name":"Пирожок с картошКАМ",
+         "amount":500.0,
+         "users":[
+            {
+               "id":"6553ed8c248dr16a0e3gU92e",
+               "username":"Чернобыльский Ежик",
+               "shortName":"ЧЕ"
+            }
+         ]
+      }
    ]
 }
 ```
@@ -257,8 +275,48 @@ _response:_ 404
 }
 ```
 
-## Добавить чек TODO()
-**POST**
+## Добавить чек
+**POST** /{roomId}/addProductFromCheck
+
+header: userId:6553ed8c624de13a7e3af92d
+
+_response:_ 200
+```json
+{
+    "id": 3,
+    "owner": {
+        "id": "6553ed8c624de13a7e3af92d",
+        "username": "test",
+        "shortName": "T"
+    },
+    "createdAt": "2023-11-14T22:45:50.516",
+    "users": [
+        {
+            "id": "6553ed8c624de13a7e3af92d",
+            "username": "test",
+            "shortName": "T"
+        },
+        {
+            "id": "6554cab904fa8275cd461f0a",
+            "username": "Енот Полоскун",
+            "shortName": "ЕП"
+        }
+    ],
+    "receipt": [
+        {
+            "name": "Котлеты по киевски",
+            "amount": 200.0,
+            "users": [
+                {
+                    "id": "6554cab904fa8275cd461f0a",
+                    "username": "Енот Полоскун",
+                    "shortName": "ЕП"
+                }
+            ]
+        }
+    ]
+}
+```
 
 
 # Misc
