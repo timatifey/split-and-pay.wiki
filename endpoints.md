@@ -287,7 +287,7 @@ _response:_ 404
 ```
 
 ## Удаление пользователя из продукта
-**POST** /api/rooms/{roomId}/deleteUserFromProduct
+**DELETE** /api/rooms/{roomId}/deleteUserFromProduct
 
 header: userId:6553ed8c624de13a7e3af92d
 ```json
