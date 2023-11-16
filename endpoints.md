@@ -342,6 +342,31 @@ _response:_ 200
 }
 ```
 
+## Получить сумму по продуктам
+
+**GET** /api/rooms/{roomId}/totalSumForUser
+
+header: userId:6553ed8c624de13a7e3af92d
+
+_response:_ 200
+```
+{
+    "userId": "6555fdf106fdf7753ebaa443",
+    "total": 101.0,
+    "perProduct": [
+        {
+            "id": 0,
+            "name": "Пиво",
+            "sum": 100.0
+        },
+        {
+            "id": 1,
+            "name": "Meat",
+            "sum": 1.0
+        }
+    ]
+}
+```
 
 # Misc
 
