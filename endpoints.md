@@ -49,6 +49,7 @@ _response:_ 200
 ```json
 {
    "id":123,
+   "name": "roomName",
    "createdDate":"2023-11-14T15:22:33.091Z",
    "owner":{
       "id":"6553ed8c624de13a7e3af92d",
@@ -78,6 +79,7 @@ _response:_ 200
 [
    {
       "id":234,
+      "name": "roomName",
       "owner":{
          "id": "6553ed8c624de13a7e3af92d",
          "username":"Плетнев Тимофей",
@@ -107,6 +109,7 @@ _response:_ 200
 ```json
 {
    "id":123,
+   "name": "roomName",
    "createdDate":"2023-11-14T15:22:33.091Z",
    "owner":{
       "id":"6553ed8c624de13a7e3af92d",
@@ -153,6 +156,7 @@ _response:_ 200
 ```json
 {
     "id": 3,
+    "name": "roomName",
     "owner": {
         "id": "6553ed8c624de13a7e3af92d",
         "username": "test",
@@ -192,6 +196,7 @@ _response:_ 200
 ```json
 {
     "id": 3,
+    "name": "roomName",
     "owner": {
         "id": "6553ed8c624de13a7e3af92d",
         "username": "test",
@@ -234,6 +239,7 @@ _response:_ 200
 ```json
 {
     "id": 3,
+    "name": "roomName",
     "owner": {
         "id": "6553ed8c624de13a7e3af92d",
         "username": "test",
@@ -289,6 +295,7 @@ _response:_ 200
 ```json
 {
     "id": 3,
+    "name": "roomName",
     "owner": {
         "id": "6553ed8c624de13a7e3af92d",
         "username": "test",
