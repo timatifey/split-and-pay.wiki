@@ -16,7 +16,7 @@ _response:_ 200
 
 ## Обновление юзера 
 
-**PUT** /api/user/
+**PUT** /api/user
 
 header: userId:6553ed8c624de13a7e3af92d
 ```json
