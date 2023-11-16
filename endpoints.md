@@ -286,6 +286,57 @@ _response:_ 404
 }
 ```
 
+## Удаление пользователя из продукта
+**POST** /api/rooms/{roomId}/deleteUserFromProduct
+
+header: userId:6553ed8c624de13a7e3af92d
+```json
+{
+    "productId": 0,
+    "userId": "6554cab904fa8275cd461f0a"
+}
+```
+_response:_ 200
+```json
+{
+    "id": 3,
+    "name": "roomName",
+    "owner": {
+        "id": "6553ed8c624de13a7e3af92d",
+        "username": "test",
+        "shortName": "T"
+    },
+    "createdAt": "2023-11-14T22:45:50.516",
+    "users": [
+        {
+            "id": "6553ed8c624de13a7e3af92d",
+            "username": "test",
+            "shortName": "T"
+        },
+        {
+            "id": "6554cab904fa8275cd461f0a",
+            "username": "Енот Полоскун",
+            "shortName": "ЕП"
+        }
+    ],
+    "receipt": [
+        {
+            "name": "Котлеты по киевски",
+            "id": 0,
+            "amount": 200.0,
+            "users": []
+        }
+    ]
+}
+```
+
+_response:_ 404
+```json
+{
+    "message": "User with id 6554cbe77f4c1c781b9e5e44 was not found."
+}
+```
+
 ## Добавить чек
 **POST** /api/{roomId}/addProductFromCheck
 
