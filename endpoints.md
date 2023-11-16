@@ -35,7 +35,7 @@ _response:_  200
 # Управление комнатой
 
 ## Создание комнаты
-**POST** /api/rooms
+**POST** /api/rooms/
 
 header: userId:6553ed8c624de13a7e3af92d
 ```json
@@ -70,7 +70,7 @@ _response:_ 200
 
 ## Получение комнат
 
-**GET** /api/rooms
+**GET** /api/rooms/
 
 header: userId:6553ed8c624de13a7e3af92d
 
