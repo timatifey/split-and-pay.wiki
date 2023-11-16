@@ -89,6 +89,7 @@ _response:_ 200
    },
    {
       "id":123,
+      "name": "roomName2",
       "owner":{
          "id":"6553ed8c624de13a7e3af92d",
          "username":"Плетнев Тимофей",
