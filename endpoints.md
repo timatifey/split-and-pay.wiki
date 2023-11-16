@@ -127,6 +127,7 @@ _response:_ 200
    "receipt":[
       {
          "name":"Пирожок с картошКАМ",
+         "id": 0,
          "amount":500.0,
          "users":[
             {
@@ -174,6 +175,7 @@ _response:_ 200
     "receipt": [
         {
             "name": "Котлеты по киевски",
+            "id": 0,
             "amount": 200.0,
             "users": []
         }
@@ -219,6 +221,7 @@ _response:_ 200
     "receipt": [
         {
             "name": "Котлеты по киевски",
+            "id": 0,
             "amount": 200.0,
             "users": []
         }
@@ -232,7 +235,7 @@ _response:_ 200
 header: userId:6553ed8c624de13a7e3af92d
 ```json
 {
-    "productName": "Котлеты по киевски",
+    "productId": 0,
     "userId": "6554cab904fa8275cd461f0a"
 }
 ```
@@ -262,6 +265,7 @@ _response:_ 200
     "receipt": [
         {
             "name": "Котлеты по киевски",
+            "id": 0,
             "amount": 200.0,
             "users": [
                 {
@@ -319,6 +323,7 @@ _response:_ 200
         {
             "name": "Котлеты по киевски",
             "amount": 200.0,
+            "id": 0,
             "users": [
                 {
                     "id": "6554cab904fa8275cd461f0a",
@@ -326,6 +331,12 @@ _response:_ 200
                     "shortName": "ЕП"
                 }
             ]
+        },
+        {
+            "name": "*БОЛ.КРУЖ.Мол.ул/паст.2,5% 1980г",
+            "id": 2,
+            "amount": 104.99,
+            "users": []
         }
     ]
 }
