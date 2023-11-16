@@ -276,7 +276,7 @@ _response:_ 404
 ```
 
 ## Добавить чек
-**POST** /{roomId}/addProductFromCheck
+**POST** /api/{roomId}/addProductFromCheck
 
 header: userId:6553ed8c624de13a7e3af92d
 ```json
