@@ -137,7 +137,8 @@ _response:_ 200
             }
          ]
       }
-   ]
+   ],
+   "totalSum": 200.17
 }
 ```
 
@@ -179,7 +180,8 @@ _response:_ 200
             "amount": 200.0,
             "users": []
         }
-    ]
+    ],
+   "totalSum": 200.17
 }
 ```
 
@@ -225,7 +227,8 @@ _response:_ 200
             "amount": 200.0,
             "users": []
         }
-    ]
+    ],
+   "totalSum": 200.17
 }
 ```
 
@@ -275,7 +278,8 @@ _response:_ 200
                 }
             ]
         }
-    ]
+    ],
+   "totalSum": 200.17
 }
 ```
 
@@ -326,7 +330,8 @@ _response:_ 200
             "amount": 200.0,
             "users": []
         }
-    ]
+    ],
+   "totalSum": 200.17
 }
 ```
 
@@ -389,7 +394,8 @@ _response:_ 200
             "amount": 104.99,
             "users": []
         }
-    ]
+    ],
+   "totalSum": 200.17
 }
 ```
 
@@ -400,7 +406,7 @@ _response:_ 200
 header: userId:6553ed8c624de13a7e3af92d
 
 _response:_ 200
-```
+```json
 {
     "userId": "6555fdf106fdf7753ebaa443",
     "total": 101.0,
